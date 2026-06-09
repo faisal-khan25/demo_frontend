@@ -1,0 +1,147 @@
+/* Empty State */
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.empty-title {
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-bottom: 6px;
+}
+
+.empty-subtitle {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+/* Applications Card */
+.applications-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Table */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.applications-table thead {
+  background: var(--gray-100);
+}
+
+.applications-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-600);
+  border-bottom: 1px solid var(--gray-200);
+  white-space: nowrap;
+}
+
+.applications-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray-100);
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+/* Cells */
+.job-title-cell {
+  font-weight: 600;
+  color: var(--brand-blue);
+}
+
+.company-cell {
+  color: var(--gray-600);
+}
+
+.date-cell {
+  color: var(--gray-400);
+  font-size: 13px;
+}
+
+/* Hover Effect */
+.applications-table tbody tr:hover {
+  background: var(--gray-50);
+  transition: background 0.2s ease;
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+
+  .applications-table {
+    min-width: 600px;
+  }
+
+  .applications-table th,
+  .applications-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .empty-title {
+    font-size: 15px;
+  }
+
+  .empty-subtitle {
+    font-size: 12px;
+  }
+}
+/* ── Chat / Shortlist additions ── */
+.shortlisted-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 1.5px solid #6ee7b7;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #065f46;
+}
+
+.shortlisted-banner-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.row-shortlisted {
+  background: #f0fdf4;
+}
+
+.row-shortlisted:hover {
+  background: #dcfce7 !important;
+}
+
+.btn-interact {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.12s, box-shadow 0.15s;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.3);
+}
+
+.btn-interact:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(37,99,235,0.4);
+}
+
+.btn-interact:active {
+  transform: translateY(0);
+}
